@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tamerawddirector-wq.github.io/sitemap.xml
